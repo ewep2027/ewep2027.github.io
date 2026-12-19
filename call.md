@@ -30,7 +30,7 @@ The conference fee will include three nights' accommodation at Sinatur Storebæl
 
 We anticipate the full conference fee for faculty, including accommodation, will be around 6000 DKK (approximately 800 EUR).
 
-We plan to have a reduced rate for graduate students. More details to come.
+Thanks to funding from the Carlsberg Foundation we are able to offer a reduced rate for 15 graduate students of 2000 DKK (approximately 270 EUR), covering registration and three nights' accommodation. This will be awarded on a competitive basis.
 
 
 ## Information for presenters
